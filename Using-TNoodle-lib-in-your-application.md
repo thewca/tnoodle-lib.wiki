@@ -1,4 +1,3 @@
-# tnoodle-lib
 [tnoodle-lib](https://github.com/thewca/tnoodle-lib) is a Java library which contains the scramble builders for all current official WCA events. To use tnoodle-lib in your application, you will need to be able to talk to Java/JVM in the background regardless of your front-end technology.
 
 # Integrating tnoodle-lib in your application
